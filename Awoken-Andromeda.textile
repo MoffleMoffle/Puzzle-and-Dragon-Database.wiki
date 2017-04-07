@@ -1,0 +1,16 @@
+"**No. 3510 Awoken Andromeda**":http://www.puzzledragonx.com/en/monster.asp?n=3510 !http://myurl/https://cdn.discordapp.com/attachments/299023815755825153/299754422341337088/unknown.png!:http://myurl/.
+B-REx1 RCV-BINDx1 SBx1 SBRx1 TEx1 TPAx2 COMBO-BOOSTx1 
+Available Killers: Any
+
+**Balance/Dragon**
+Rarity 7
+Cost 35
+Inheritable
+**Weighted 815**
+HP 3785
+ATK 1488
+RCV 418
+**Active Skill (12 -> 8)**
+Changes Fire Orbs to Water, Light Orbs to Heal; Changes Jammers & Poison Orbs to Wood
+**Leader Skill [ 1/81/1 Resist 57.75% ]**
+3x ATK when Water & Wood attack at once; 3x ATK & 35% reduced damage when matching 5 Heal orbs in a cross formation
